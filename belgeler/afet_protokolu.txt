@@ -1,0 +1,14 @@
+AFET VE ACİL DURUM MÜDAHALE PROTOKOLÜ
+Kod: PROTOKOL-X-2026
+
+1. SİSMİK ALARM VE TRİYAJ PROSEDÜRÜ:
+Sensörlerden gelen dikey ivme (Z ekseni) 1.5g değerini aştığında sistem otonom alarm durumuna geçer. İlk 5 saniye içinde otonom buzzer (siren) tetiklenir. Sistem, ana veritabanına "Kritik Afet" kaydı düşer.
+
+2. OTONOM GÜVENLİK ÖNLEMLERİ:
+Sarsıntı algılandığı an, ikincil afetleri önlemek amacıyla bölgedeki ana gaz vanaları ve elektrik şebekeleri otonom olarak kapatılır. 
+
+3. TAHLİYE VE TOPLANMA ALANLARI:
+Arama kurtarma ekipleri öncelikle nüfus yoğunluğunun en yüksek olduğu A Sektörü (Kuzey Kampüsü) ve B Sektörü (Merkez Meydan) toplanma alanlarına sevk edilmelidir. Halkın binalardan uzak, açık yeşil alanlarda toplanması sağlanmalıdır.
+
+4. İLETİŞİM VE DUYURU KURALLARI:
+Halka yapılacak duyurularda asla "panik", "büyük felaket", "kurtuluş yok" gibi kaotik kelimeler kullanılmamalıdır. İletişim ajanı, sakinleştirici, yönlendirici ve net bir dil kullanarak halkı toplanma alanlarına yönlendirmelidir.
